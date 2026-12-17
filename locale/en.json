@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Aliyun cash coupon balance",
+    "description": "Enter an Aliyun AccessKey (a RAM account needs read-only BSS access) to query each cash coupon's face value, balance, effective and expiry time, and the total remaining balance via QueryCashCoupons. Credentials stay on this machine; refresh manually."
+  }
+}
