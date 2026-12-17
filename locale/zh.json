@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "阿里云代金券余额",
+    "description": "在右侧栏填入阿里云 AccessKey（RAM 账号需 BSS 只读权限），调用 QueryCashCoupons 查询每张代金券的面额、余额、生效与失效时间，并合计可用余额。凭据保存在本机，支持手动刷新。"
+  }
+}
